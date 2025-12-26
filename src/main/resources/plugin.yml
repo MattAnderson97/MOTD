@@ -1,0 +1,4 @@
+name: MOTD
+version: '1.0-SNAPSHOT'
+main: space.wolv.motd.MOTD
+api-version: '1.21'
